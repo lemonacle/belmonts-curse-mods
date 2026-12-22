@@ -11,17 +11,35 @@
     "title_id": "0100BA4026E94000",
     "build_id": "0F1169AA7D0FA4529C861F96ADEC306E",
     "mods": {
-      "RenderScale Fix v3 (1.1.0)": {
-        "path": "RenderScale Fix v3 (1.1.0)/exefs/RenderScale Fix v3 (1.1.0).pchtxt",
-        "sha256": "c8a85ca5eabf4625e9f6e005bdfc47b4207a5b8e4839a2735e2d40eafb7db46c"
-      },
-      "Manual-Zoom v3 (1.1.0)": {
-        "path": "Manual-Zoom v3 (1.1.0)/exefs/Manual-Zoom v3 (1.1.0).pchtxt",
-        "sha256": "d9ee9ff072586e5db41651880105c145ca1e516aaaf8051ff77a7fe55405e443"
-      },
       "4x3 v5 (1.1.0)": {
         "path": "4x3 v5 (1.1.0)/exefs/4x3 v5 (1.1.0).pchtxt",
         "sha256": "d1e421525a5914a96dc139256835d935d16113e0466a449b2aa4bc2c2b851660"
+      },
+      "Manual-Zoom v3 (1.1.0)": {
+        "path": "Manual-Zoom v3 (1.1.0)/exefs/Manual-Zoom v3 (1.1.0).pchtxt",
+        "sha256": "88f7d12d74cd11c1bfd44ee71a9d0aae72a1b7ea02389b343b55a568a62e185e"
+      },
+      "NGPlus-v15-Peanuts-r1": {
+        "path": "NGPlus-v15-Peanuts-r1/exefs/NGPlus-v15-Peanuts-r1.pchtxt",
+        "sha256": "b88a96051c027006627428dfb22cff8819c89052cf95f9454edb70ca2bfd564f"
+      },
+      "Relic-Restore-Three": {
+        "path": "Relic-Restore-Three/exefs/Relic-Restore-Three.pchtxt",
+        "sha256": "0dd4c261349720ef026af74026016e5f8c2d3fa98ad339fa70d06a2ebdcc5bf4"
+      },
+      "Relic-Toggle-v1": {
+        "path": "Relic-Toggle-v1/exefs/Relic-Toggle-v1.pchtxt",
+        "sha256": "a41c3792d95a55e08841a292c88fac0bf2c5378c87fcd99ab29bdc2b7c8ac3a2"
+      },
+      "RenderScale Fix v3 (1.1.0)": {
+        "path": "RenderScale Fix v3 (1.1.0)/exefs/RenderScale Fix v3 (1.1.0).pchtxt",
+        "sha256": "181e2954d0d488fdc8128db79764e2c43c298de7c7a76138de795b882a64cf44"
+      }
+    },
+    "cheats": {
+      "Speed-v1-Cheat": {
+        "path": "Speed-v1-Cheat/cheats/0F1169AA7D0FA452.txt",
+        "sha256": "622b12dffa29919f6bbd1e02526b124c99b24bfaf7960038ad3a905d6a62f6c6"
       }
     }
   }

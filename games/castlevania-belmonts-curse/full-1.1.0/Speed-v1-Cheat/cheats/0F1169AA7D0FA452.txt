@@ -1,0 +1,2 @@
+[Rose Movement Speed 2x]
+04000000 02106918 1E282900
